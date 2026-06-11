@@ -1,6 +1,3 @@
 I am master
-<<<<<<< HEAD
-login
-payment
-google pay
+comment
 
